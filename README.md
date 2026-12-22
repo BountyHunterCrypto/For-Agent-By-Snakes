@@ -1,11 +1,11 @@
 # For Agent By Snakes
 
-> **A private living archive of projects Snakes makes for Agent.**
+> **A living archive of projects Snakes makes for Agent.**
 
 **Owner:** Snakes (`BountyHunterCrypto`)  
 **Made for:** Agent  
 **Status:** Archive ready - no projects added yet  
-**Visibility:** Private
+**Visibility:** Public
 
 ---
 
@@ -144,5 +144,5 @@ For-Agent-By-Snakes/
 - Use `python tools/archive.py` instead of copying folders by hand.
 - Run `python tools/archive.py validate` before committing.
 - Keep `archive.json` and the generated files in sync with `python tools/archive.py render`.
-- Do not make this repository public or add collaborators unless Snakes asks.
+- This repository is public: never commit secrets, tokens, `.env` files, or private project data. Do not add collaborators unless Snakes asks.
 - Do not commit secrets. Check `git diff --cached` before pushing.
