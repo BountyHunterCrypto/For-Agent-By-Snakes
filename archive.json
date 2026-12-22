@@ -5,5 +5,34 @@
   "for": "Agent",
   "description": "A living archive of projects Snakes makes for Agent.",
   "updated_at": "2026-12-22",
-  "projects": []
+  "projects": [
+    {
+      "slug": "agent-skyblock-mod-kit",
+      "title": "Agent's Skyblock Mod Kit",
+      "summary": "Agent's Hypixel SkyBlock Fabric setup: Skyblocker + SkyHanni + required dependencies, one-command installer/updater with SHA-512 verification and backups, full install guide, optional mod recommendations, an API health probe, and a code-level review of the API bugs both mods hit.",
+      "status": "working",
+      "tags": [
+        "hypixel-skyblock",
+        "agent",
+        "fabric",
+        "mods",
+        "automation",
+        "api"
+      ],
+      "archived_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "source": {
+        "type": "local",
+        "location": "C:\\Users\\ryanm\\AppData\\Local\\Temp\\opencode\\agent-skyblock-mod-kit-src",
+        "relative": "../agent-skyblock-mod-kit-src"
+      },
+      "repo_url": null,
+      "snapshot": "projects/agent-skyblock-mod-kit/source",
+      "file_count": 9,
+      "size_bytes": 96915,
+      "skipped_large": [],
+      "skipped_sensitive": [],
+      "skipped_symlinks": []
+    }
+  ]
 }

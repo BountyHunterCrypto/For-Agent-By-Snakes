@@ -4,7 +4,7 @@
 
 **Owner:** Snakes (`BountyHunterCrypto`)  
 **Made for:** Agent  
-**Status:** Archive ready - no projects added yet  
+**Status:** Active - 1 project archived (Agent's Skyblock Mod Kit)  
 **Visibility:** Public
 
 ---
@@ -22,7 +22,9 @@ Projects can be anything: Hypixel Skyblock tools, mod ideas, API experiments, bo
 ## Archived projects
 
 <!-- ARCHIVE:PROJECTS:START -->
-_No projects archived yet. Add the first one with `python tools/archive.py add ...`._
+| # | Project | Status | Tags | Archived | Snapshot |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Agent's Skyblock Mod Kit](projects/agent-skyblock-mod-kit/README.md) | `working` | `hypixel-skyblock`, `agent`, `fabric`, `mods`, `automation`, `api` | 2026-12-22 | 9 files, 94.6 KB |
 <!-- ARCHIVE:PROJECTS:END -->
 
 ---

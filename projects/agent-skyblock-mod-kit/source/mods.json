@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-22T19:40:46+00:00",
+  "minecraft_version": "26.2",
+  "profile": "extras",
+  "channel": "auto",
+  "mods": [
+    {
+      "slug": "skyblocker-liap",
+      "project_id": "y6DuFGwJ",
+      "title": "Skyblocker • Hypixel Skyblock",
+      "version_number": "v6.11.0+26.2",
+      "version_type": "release",
+      "date_published": "2026-10-19T03:15:46.226672Z",
+      "filename": "skyblocker-6.11.0+26.2.jar",
+      "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/Xjl0gQEB/skyblocker-6.11.0%2B26.2.jar",
+      "size": 20008840,
+      "sha512": "946b7ec8a5df45715681523d071f128055837032531eb52c0ed8e2ecab057b889a66778c2e7d0060e4935c792fcb98f02b9f0df22094e09e8c193150495d8bf7",
+      "dependencies": [
+        "fabric-language-kotlin",
+        "fabric-api"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "skyhanni",
+      "project_id": "byNkmv5G",
+      "title": "SkyHanni for Hypixel SkyBlock",
+      "version_number": "9.10.0",
+      "version_type": "beta",
+      "date_published": "2026-12-22T11:56:45.304998Z",
+      "filename": "SkyHanni-9.10.0-mc26.2.jar",
+      "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/bc1ytjpW/SkyHanni-9.10.0-mc26.2.jar",
+      "size": 29145109,
+      "sha512": "c24134bbf9752d1a8d2c954d2cff420f7bf9307ab639be1c0799e6379b0b0bea64c6b7d5f3432e70285240a6c7abf44e60088d733d369076a5e7e77205832cb9",
+      "dependencies": [
+        "fabric-api",
+        "hypixel-mod-api",
+        "fabric-language-kotlin"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "modmenu",
+      "project_id": "mOgUt4GM",
+      "title": "Mod Menu",
+      "version_number": "20.0.5",
+      "version_type": "release",
+      "date_published": "2026-12-10T06:55:36.032367Z",
+      "filename": "modmenu-20.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+      "size": 858928,
+      "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+      "dependencies": [
+        "placeholder-api",
+        "fabric-api"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "sodium",
+      "project_id": "AANobbMI",
+      "title": "Sodium",
+      "version_number": "mc26.2-0.9.4-fabric",
+      "version_type": "release",
+      "date_published": "2026-12-08T00:22:24.417245Z",
+      "filename": "sodium-fabric-0.9.4+mc26.2.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
+      "size": 1919209,
+      "sha512": "2785909f8c834ea867084af1b5b172be770e59e015dacacff9cf3ba36b152fc80646353f5a93cadd03ab23833d3093c8be520267545dac8b6abc0addc57da40a",
+      "dependencies": [],
+      "required_by": []
+    },
+    {
+      "slug": "immediatelyfast",
+      "project_id": "5ZwdcRci",
+      "title": "ImmediatelyFast",
+      "version_number": "1.16.6+26.2-fabric",
+      "version_type": "release",
+      "date_published": "2026-12-14T18:50:09.775335Z",
+      "filename": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/PzdmDwx6/ImmediatelyFast-Fabric-1.16.6%2B26.2.jar",
+      "size": 108472,
+      "sha512": "dc7950874ae3451af60e279292d60d87050744cfb730155dfa66e161b8fc3365351d99139d39f27606394f218616a6c3a26dd968725a00cc44f1b8ca3f54ea44",
+      "dependencies": [],
+      "required_by": []
+    },
+    {
+      "slug": "lithium",
+      "project_id": "gvQqBUqZ",
+      "title": "Lithium",
+      "version_number": "mc26.2-0.25.3-fabric",
+      "version_type": "release",
+      "date_published": "2026-07-29T12:19:55.348704Z",
+      "filename": "lithium-fabric-0.25.3+mc26.2.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
+      "size": 912850,
+      "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd",
+      "dependencies": [],
+      "required_by": []
+    },
+    {
+      "slug": "bazaar-utils",
+      "project_id": "c4u7nzUZ",
+      "title": "Bazaar Utils ✦ Hypixel Skyblock",
+      "version_number": "0.6.2-beta.5+mc26.2",
+      "version_type": "release",
+      "date_published": "2026-12-01T17:11:17.383140Z",
+      "filename": "bazaarutils-0.6.2-beta.5+mc26.2.jar",
+      "url": "https://cdn.modrinth.com/data/c4u7nzUZ/versions/7GSbZq90/bazaarutils-0.6.2-beta.5%2Bmc26.2.jar",
+      "size": 2984791,
+      "sha512": "e5e94595fa6c5bb1270a64e7cf9211e359fdc572ba0e728cf5b9ff1e18713377f60a7c4835da7fdcacaa7ef6dc8b163c1ce397b7bb899a4e5f02d14f67ba482f",
+      "dependencies": [
+        "fabric-api",
+        "yacl"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "skyocean",
+      "project_id": "dIczrQAR",
+      "title": "SkyOcean",
+      "version_number": "1.19.0",
+      "version_type": "release",
+      "date_published": "2026-12-05T19:51:09.491305Z",
+      "filename": "SkyOcean-1.19.0-26.2.jar",
+      "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/JgDYWSKn/SkyOcean-1.19.0-26.2.jar",
+      "size": 13756702,
+      "sha512": "5253724799deea5b543edbfc5095859263abf34bb3a5a24616485d57806875275d4a83b0ba70902e416bb8787756f216ed2baf8daa7d82e95b83a9b1e891564c",
+      "dependencies": [
+        "fabric-api",
+        "fabric-language-kotlin"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "odin",
+      "project_id": "jJJLywXp",
+      "title": "Odin - Hypixel Skyblock",
+      "version_number": "0.3.6",
+      "version_type": "beta",
+      "date_published": "2026-10-06T14:04:43.885436Z",
+      "filename": "Odin-0.3.6.jar",
+      "url": "https://cdn.modrinth.com/data/jJJLywXp/versions/9bsBi70Z/Odin-0.3.6.jar",
+      "size": 6662789,
+      "sha512": "63b5e42a061d0bdedea1d0383fc30623b92d2381673ec62ea72a4c58d5e8f5bc89e8ae23339793114ebbac95cd6315597abec314e9e31454f74555953a6dde8a",
+      "dependencies": [
+        "fabric-language-kotlin",
+        "fabric-api"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "aaron-mod",
+      "project_id": "axe0DxiW",
+      "title": "Aaron’s Mod",
+      "version_number": "3.1.1+26.2",
+      "version_type": "release",
+      "date_published": "2026-11-10T15:20:11.600606Z",
+      "filename": "aaron-mod-3.1.1+26.2.jar",
+      "url": "https://cdn.modrinth.com/data/axe0DxiW/versions/vayZwBbH/aaron-mod-3.1.1%2B26.2.jar",
+      "size": 2592973,
+      "sha512": "7eef93078064534782e710a2114d8672b29b816bd1954c1a0869dc6b75ef234f906ed880598920c74bfd956e84d3f6a122da0058db8ae9434964cedd84946508",
+      "dependencies": [
+        "fabric-api",
+        "fabric-language-kotlin"
+      ],
+      "required_by": []
+    },
+    {
+      "slug": "fabric-language-kotlin",
+      "project_id": "Ha28R6CL",
+      "title": "Fabric Language Kotlin",
+      "version_number": "1.14.4+kotlin.2.5.0",
+      "version_type": "release",
+      "date_published": "2026-12-02T13:36:17.580590Z",
+      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "size": 8344584,
+      "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+      "dependencies": [],
+      "required_by": [
+        "aaron-mod",
+        "odin",
+        "skyblocker-liap",
+        "skyhanni",
+        "skyocean"
+      ]
+    },
+    {
+      "slug": "fabric-api",
+      "project_id": "P7dR8mSH",
+      "title": "Fabric API",
+      "version_number": "0.161.2+26.2",
+      "version_type": "release",
+      "date_published": "2026-12-13T12:01:50.283025Z",
+      "filename": "fabric-api-0.161.2+26.2.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar",
+      "size": 2574552,
+      "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271",
+      "dependencies": [],
+      "required_by": [
+        "aaron-mod",
+        "bazaar-utils",
+        "modmenu",
+        "odin",
+        "skyblocker-liap",
+        "skyhanni",
+        "skyocean",
+        "yacl"
+      ]
+    },
+    {
+      "slug": "hypixel-mod-api",
+      "project_id": "1A2mKfBx",
+      "title": "Hypixel Mod API",
+      "version_number": "1.0.3+build.1+mc26.1",
+      "version_type": "release",
+      "date_published": "2026-11-21T00:34:52.250961Z",
+      "filename": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+      "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+      "size": 94311,
+      "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+      "dependencies": [],
+      "required_by": [
+        "skyhanni"
+      ]
+    },
+    {
+      "slug": "placeholder-api",
+      "project_id": "eXts2L7r",
+      "title": "Text Placeholder API",
+      "version_number": "3.1.0-beta.1+26.2",
+      "version_type": "release",
+      "date_published": "2026-05-27T20:57:38.795530Z",
+      "filename": "placeholder-api-3.1.0-beta.1+26.2.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1%2B26.2.jar",
+      "size": 254973,
+      "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397",
+      "dependencies": [],
+      "required_by": [
+        "modmenu"
+      ]
+    },
+    {
+      "slug": "yacl",
+      "project_id": "1eAoo2KR",
+      "title": "YetAnotherConfigLib (YACL)",
+      "version_number": "3.9.12+26.2-fabric",
+      "version_type": "release",
+      "date_published": "2026-12-09T02:14:48.172086Z",
+      "filename": "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/xfGPVxlw/yet_another_config_lib_v3-3.9.12%2B26.2-fabric.jar",
+      "size": 1127050,
+      "sha512": "9c6681d945cd64d6f6c9e11ddaf30d7b9dfa767f4cc567bc4c11111513eadd984a27cffb490d3eaf40ca4ab51097a983c397b4fb91b8cdaedb3b926a62396032",
+      "dependencies": [
+        "fabric-api"
+      ],
+      "required_by": [
+        "bazaar-utils"
+      ]
+    }
+  ]
+}
